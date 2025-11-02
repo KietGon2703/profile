@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Giới thiệu — Nguyễn Tuấn Kiệt & Lưu Trần Lya + Trợ thủ học tập</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#7c3aed; --muted:#9aa4b2; --glass: rgba(255,255,255,0.04);
+      --glass-2: rgba(124,58,237,0.08);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071022 0%, #0b1220 60%), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="%23071322"/><stop offset="1" stop-color="%230b1220"/></linearGradient></defs></svg>') no-repeat fixed center; color:#e6eef8}
+    .container{max-width:1100px;margin:40px auto;padding:28px}
+    header{display:flex;align-items:center;gap:18px;margin-bottom:24px}
+    .logo{width:76px;height:76px;border-radius:16px;background:linear-gradient(135deg,var(--accent),#4f46e5);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(7,10,25,0.6)}
+    .logo h1{color:white;font-size:20px;margin:0}
+    h2{margin:0;font-weight:700}
+    p.lead{color:var(--muted);margin-top:6px}
+
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+    .card{background:linear-gradient(180deg,var(--card), rgba(11,18,32,0.6));border-radius:14px;padding:18px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    /* People card */
+    .person{grid-column:span 4;display:flex;flex-direction:column;gap:12px}
+    .avatar{height:180px;border-radius:12px;overflow:hidden;display:block}
+    .info{padding:8px}
+    .name{font-size:18px;font-weight:700}
+    .meta{color:var(--muted);font-size:14px;margin-top:6px}
+
+    /* Chatbot card larger */
+    .chatbot{grid-column:span 8;display:flex;flex-direction:column;gap:14px}
+    .chat-window{background:linear-gradient(180deg,rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:14px;min-height:220px;border:1px solid var(--glass-2)}
+    .msg{display:flex;gap:10px;margin-bottom:12px}
+    .msg.user{justify-content:flex-end}
+    .bubble{max-width:65%;padding:10px 12px;border-radius:12px;font-size:14px;line-height:1.4}
+    .bubble.bot{background:linear-gradient(90deg, rgba(124,58,237,0.12), rgba(79,70,229,0.07));border:1px solid rgba(124,58,237,0.18)}
+    .bubble.user{background:linear-gradient(90deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));border:1px solid rgba(255,255,255,0.04)}
+
+    /* Subject images row */
+    .subjects{display:flex;gap:10px;margin-top:6px}
+    .subimg{flex:1;border-radius:10px;overflow:hidden;height:86px}
+    .subimg img{width:100%;height:100%;object-fit:cover;display:block}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+
+    @media (max-width:900px){.person{grid-column:span 12}.chatbot{grid-column:span 12}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"><h1>Trợ thủ<br>Học tập</h1></div>
+      <div>
+        <h2>Giới thiệu: Nguyễn Tuấn Kiệt & Lưu Trần Lya</h2>
+        <p class="lead">Hai học sinh THPT Sơn Hà, lớp 10A1 — cùng thiết kế một trợ thủ học tập thân thiện và chính xác.</p>
+      </div>
+    </header>
+
+    <main class="grid">
+      <!-- Person 1 -->
+      <section class="card person">
+        <a class="avatar" href="#" aria-hidden="true">
+          <img src="https://source.unsplash.com/800x600/?student,portrait" alt="Ảnh đại diện Nguyễn Tuấn Kiệt">
+        </a>
+        <div class="info">
+          <div class="name">Nguyễn Tuấn Kiệt</div>
+          <div class="meta">Sinh năm: 2010<br>Học sinh: THPT Sơn Hà — Lớp 10A1</div>
+        </div>
+      </section>
+
+      <!-- Person 2 -->
+      <section class="card person">
+        <a class="avatar" href="#" aria-hidden="true">
+          <img src="https://source.unsplash.com/800x600/?student,girl,portrait" alt="Ảnh đại diện Lưu Trần Lya">
+        </a>
+        <div class="info">
+          <div class="name">Lưu Trần Lya</div>
+          <div class="meta">Sinh năm: 2010<br>Học sinh: THPT Sơn Hà — Lớp 10A1</div>
+        </div>
+      </section>
+
+      <!-- Chatbot -->
+      <section class="card chatbot">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+          <div>
+            <div style="font-weight:700;font-size:18px">Trợ thủ học tập — Chatbot</div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Cách nói chuyện: thân thiện — Thông tin: chính xác</div>
+          </div>
+          <div style="text-align:right;color:var(--muted);font-size:13px">Thiết kế bởi: Nguyễn Tuấn Kiệt & Lưu Trần Lya</div>
+        </div>
+
+        <div class="chat-window" role="log" aria-live="polite">
+          <div class="msg bot">
+            <div class="bubble bot">Xin chào! Mình là <strong>Trợ thủ học tập</strong>. Mình có thể giúp giải bài toán, giải thích khái niệm hoá học, sinh học, vật lý và cung cấp câu trả lời chính xác. Bạn cần mình giúp gì hôm nay?</div>
+          </div>
+
+          <div class="msg user">
+            <div class="bubble user">Cho mình lời giải bài toán: x^2 - 5x + 6 = 0</div>
+          </div>
+
+          <div class="msg bot">
+            <div class="bubble bot">Rất tốt — nghiệm là x = 2 và x = 3. Nếu bạn muốn, mình sẽ ra các bước giải chi tiết nhé!</div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="font-weight:600">Tài nguyên hình ảnh môn học</div>
+          <div class="subjects">
+            <div class="subimg"><img src="https://source.unsplash.com/600x400/?mathematics" alt="Toán"></div>
+            <div class="subimg"><img src="https://source.unsplash.com/600x400/?chemistry,lab" alt="Hoá học"></div>
+            <div class="subimg"><img src="https://source.unsplash.com/600x400/?biology,microscope" alt="Sinh học"></div>
+            <div class="subimg"><img src="https://source.unsplash.com/600x400/?physics,experiment" alt="Vật lí"></div>
+          </div>
+        </div>
+
+        <footer>
+          <div><strong>Ghi chú:</strong> Chatbot được thiết kế để nói chuyện thân thiện và ưu tiên thông tin chính xác — hãy luôn đối chiếu câu trả lời với sách giáo khoa hoặc giáo viên khi giải các bài tập quan trọng.</div>
+        </footer>
+      </section>
+
+    </main>
+
+  </div>
+</body>
+</html>
